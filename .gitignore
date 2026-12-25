@@ -1,0 +1,13 @@
+# IAR build output
+**/EWARM/*/Obj/
+**/EWARM/*/List/
+**/EWARM/*/Exe/
+**/EWARM/*.dep
+
+# Local settings
+firebase_config.py
+/Code Website/asset/js/firebase.js
+
+__pycache__/
+.DS_Store
+Thumbs.db
