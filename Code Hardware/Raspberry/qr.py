@@ -16,12 +16,7 @@ ser = serial.Serial(
          timeout=1
 )
 
-config = {
-  "apiKey": "AIzaSyAULD_5XOVsrub8anXNRIQkPdOEX8Z1Qjw",
-  "authDomain": "project2-b7d1e.firebaseapp.com",
-  "databaseURL": "https://project2-b7d1e-default-rtdb.firebaseio.com",
-  "storageBucket": "project2-b7d1e.appspot.com"
-};
+from firebase_config import config
 firebase = pyrebase.initialize_app(config)
 while True:
       database = firebase.database()
